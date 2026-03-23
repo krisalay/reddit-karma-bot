@@ -1,0 +1,17 @@
+[Unit]
+Description=Reddit Karma Agent
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/reddit-karma-agent
+EnvironmentFile=/home/ubuntu/reddit-karma-agent/.env
+ExecStart=/home/ubuntu/reddit-karma-agent/karma-agent
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

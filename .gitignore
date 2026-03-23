@@ -1,0 +1,5 @@
+.env
+karma_log.json
+posts_log.json
+karma-agent
+*.log
