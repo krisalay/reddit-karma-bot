@@ -19,8 +19,8 @@ echo "==> Installing git..."
 sudo apt-get install -y git
 
 echo "==> Cloning repo..."
-git clone https://github.com/yourusername/reddit-karma-agent.git ~/reddit-karma-agent
-cd ~/reddit-karma-agent
+git clone https://github.com/krisalay/reddit-karma-bot.git ~/reddit-karma-bot
+cd ~/reddit-karma-bot
 
 echo "==> Building binary..."
 go build -o karma-agent ./cmd/agent/main.go
@@ -34,6 +34,6 @@ echo ""
 echo "✅ Setup complete!"
 echo ""
 echo "Next steps:"
-echo "  1. Copy your .env file:  scp .env user@<server-ip>:~/reddit-karma-agent/.env"
+echo "  1. Copy your .env file:  scp .env user@<server-ip>:~/reddit-karma-bot/.env"
 echo "  2. Start the service:    sudo systemctl start reddit-karma-agent"
 echo "  3. Check logs:           sudo journalctl -u reddit-karma-agent -f"
